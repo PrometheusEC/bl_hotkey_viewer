@@ -125,4 +125,5 @@ VFX artist with experience in lighting, compositing workflows, and pipeline tool
 
 # License
 
-MIT License (or your preferred license)
+MIT License
+
